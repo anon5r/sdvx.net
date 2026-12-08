@@ -24,10 +24,10 @@
     "typecheck": "tsc --noEmit && pnpm --filter @sdvx/pages typecheck"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261108.1",
-    "@types/node": "^26.6.6",
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0",
-    "wrangler": "^4.158.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.0"
   }
 }
